@@ -81,8 +81,8 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{padding:0}
 
 details{margin-top:28px;border-top:1px solid var(--hair)}
 summary{cursor:pointer;padding:12px 0;font-size:var(--t-s)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px;margin:4px 0 16px}
-.grid button{padding:0;min-height:40px;font-size:var(--t-s);font-weight:400;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin:4px 0 16px}
+.grid button{padding:0;min-height:44px;font-size:var(--t-s);font-weight:400;font-variant-numeric:tabular-nums}
 .grid .done{background:var(--ink);color:var(--paper);font-weight:700}
 .grid .cur{outline:3px solid var(--pen);outline-offset:2px}
 
@@ -176,18 +176,20 @@ function home() {
     <li>Questions 21 to 40 have more than one correct answer and carry 3 marks each. Choose all of them.</li>
   </ul>
   <h2>Papers</h2>
+  <p class="s">Study shows every question with its answer marked. Test asks the same questions and marks each answer as you go. Timed papers are marked when you hand in or when the time runs out.</p>
   <div class="papers">
-    ${resume ? paper("Resume " + st.run.title.toLowerCase(), "You stopped at question " + (st.run.i + 1) + ".", st.run.ids.length + " questions", [["resume", "Resume", 1]]) : ""}
+    ${resume ? paper("Resume " + st.run.title.toLowerCase(), resumeNote(), Object.values(st.run.ans).filter(a => a.length).length + " of " + st.run.ids.length + " questions answered", [["resume", "Resume", 1]]) : ""}
     ${paper("Revision notes", "Acts and years, acronyms, numbers and the lists to know.", DATA.notes.length + " sheets", [["m-notes", "Open", 1]])}
     ${HASPAST ? paper("2024-25 past paper", "The real questions in their original order.", "40 questions, 50 min", [["s-past", "Study", 1], ["m-past", "Test"]]) : ""}
-    ${paper("Core set", "One question for each list, body, Act and number on the cheat sheet.", CORE.length + " questions", [["s-core", "Study", 1], ["m-core", "Test"]])}
-    ${paper("Practice by week", "Choose weeks, then study or test.", bank.length + " questions", [["m-prac", "Choose"]])}
-    ${paper("Corrections", wrongN ? "The questions you got wrong." : "Nothing here until you get a question wrong.", wrongN + " to redo", [["s-wrong", "Study", 0, !wrongN], ["m-wrong", "Redo", 0, !wrongN]])}
+    ${paper("Core set", "One question for each list, body, Act and number on the cheat sheet in Revision notes.", CORE.length + " questions", [["s-core", "Study", 1], ["m-core", "Test"]])}
+    ${paper("Practice by week", "Choose weeks, then study or test.", bank.length + " questions", [["m-prac", "Choose weeks"]])}
+    ${paper("Corrections", wrongN ? "Questions you got wrong, until you get each one right." : "Nothing here until you get a question wrong.", wrongN + " to redo", [["s-wrong", "Study", 0, !wrongN], ["m-wrong", "Redo", 0, !wrongN]])}
     ${paper("Mock test", "A fresh draw each time, weighted like the 2024-25 paper. Marked when you hand in.", "40 questions, 50 min", [["m-mock", "Test"]])}
   </div>
   ${last.length ? `<h2>Recent marks</h2><table><tr><th scope="col">Paper</th><th scope="col">Date</th><th scope="col" class="num">Mark</th></tr>${last.map(h => `<tr><td>${esc(h.title)}</td><td>${new Date(h.at).toLocaleDateString()}</td><td class="num">${h.score} of ${h.total}</td></tr>`).join("")}</table>` : ""}
   <h2>How it is marked</h2>
-  <p class="s">Answers follow the lecture slides. Where a slide is unclear or disagrees with current law, the question carries a note. A choose-all question scores 3 only when every box is right.</p>${FOOT}`;
+  <p class="s">Answers follow the lecture slides. Where a slide is unclear or disagrees with current law, the question carries a note. A choose-all question scores 3 only when every box is right.</p>
+  <p class="s">Your marks, corrections and any paper you leave part way are saved in this browser only.</p>${FOOT}`;
   if (!first) focusOn("h1"); first = false;
   on("resume", () => show());
   on("m-mock", startMock);
@@ -209,6 +211,12 @@ function paper(title, desc, meta, btns) {
   return `<div class="paper"><div><b>${esc(title)}</b><span>${esc(desc)}</span><span class="m">${esc(meta)}</span></div>
     <div class="acts">${btns.map(b => `<button id="${b[0]}" class="${b[2] ? "p" : ""}" ${b[3] ? "disabled" : ""} aria-label="${esc(b[1] + ", " + title)}">${b[1]}</button>`).join("")}</div></div>`;
 }
+// What the resume row says. A timed paper's clock keeps running while you are away.
+function resumeNote() {
+  const r = st.run, left = r.limit ? Math.ceil(timeLeft() / 60) : 0;
+  const clock = !r.limit ? "" : left ? ` ${left} ${left === 1 ? "minute" : "minutes"} left. The clock keeps running while you are away.` : " Time is up. Resume to see your mark.";
+  return `You stopped at question ${r.i + 1}.${clock} Starting another paper replaces it.`;
+}
 const leastSeen = qs => shuffle(qs).sort((a, b) => (st.seen[a.id] || 0) - (st.seen[b.id] || 0));
 
 // Study view. Every question on one page with the right answers already marked.
@@ -217,10 +225,10 @@ function study(title, ids, test) {
   app.innerHTML = `<div class="top"><button class="l" id="back">Back to papers</button><b>Study</b><span class="s">${ids.length} questions</span></div>
   <h1 style="margin-top:20px">${esc(title)}</h1>
   <p class="s">Each right answer is marked. Read through, then test yourself on the same questions.</p>
-  <div class="nav"><span></span><button id="t1">Test me now</button></div>
+  <div class="nav"><span></span><button id="t1">Test me on these</button></div>
   ${ids.map((id, i) => { const q = BYID[id]; return `<div class="rev"><div class="qn"><span class="cond">Question ${i + 1}</span><span>(${marks(q)} marks)</span></div><p class="stem">${esc(q.q)}</p>
     ${q.options.map((o, k) => row(q, k, k, q.answer.includes(k), "checkbox", q.answer.includes(k) ? "right" : "", true)).join("")}${feedback(q)}</div>`; }).join("")}
-  <div class="nav"><button id="up">Back to the top</button><button class="p" id="t2">Now test me</button></div>${FOOT}`;
+  <div class="nav"><button id="up">Back to the top</button><button class="p" id="t2">Test me on these</button></div>${FOOT}`;
   focusOn("h1"); window.scrollTo(0, 0);
   on("back", () => home()); on("t1", test); on("t2", test); on("up", () => { window.scrollTo(0, 0); focusOn("h1"); });
 }
@@ -262,7 +270,7 @@ function setup() {
   const tickBox = (group, type, v, text, checked, i) => `<label class="o"><input type="${type}" name="${group}" value="${v}" ${checked ? "checked" : ""}><span class="box">${xMark(i)}</span><span>${text}</span></label>`;
   app.innerHTML = `<div class="top"><button class="l" id="back">Back to papers</button></div>
   <h1 style="margin-top:20px">Practice by week</h1>
-  <fieldset id="wk"><legend><h2>Weeks</h2></legend><div class="cols">${weeksPresent.map((w, i) => tickBox("wk", "checkbox", w, `${esc(WEEKS[w] || "Week " + w)} <span class="s">${bank.filter(q => q.week === w).length}</span>`, p.weeks.includes(w), i)).join("")}</div></fieldset>
+  <fieldset id="wk"><legend><h2>Weeks</h2></legend><div class="cols">${weeksPresent.map((w, i) => tickBox("wk", "checkbox", w, `${esc(WEEKS[w] || "Week " + w)} <span class="s">${bank.filter(q => q.week === w).length} questions</span>`, p.weeks.includes(w), i)).join("")}</div></fieldset>
   <fieldset id="kd"><legend><h2>Taken from</h2></legend><div class="cols">${[["lecture","Lecture slides"],["seminar","Seminar slides"],["reading","Set readings"]].map(([k, t], i) => tickBox("kd", "checkbox", k, t, p.kinds.includes(k), i)).join("")}</div></fieldset>
   <fieldset id="nn"><legend><h2>Number of questions</h2></legend><div class="cols">${[10, 20, 40, 0].map((n, i) => tickBox("n", "radio", n, n || "All of them", p.n === n, i)).join("")}</div></fieldset>
   <p class="s" id="cnt" aria-live="polite"></p><div class="nav"><button id="go">Test me</button><button class="p" id="sg">Study these</button></div>`;
@@ -300,10 +308,10 @@ function question() {
   const opts = r.order[q.id].map((k, i) => row(q, k, i, picked.includes(k), multi ? "checkbox" : "radio", checked ? stateOf(q, k, picked) : "", checked)).join("");
   const answered = Object.values(r.ans).filter(a => a.length).length;
   app.innerHTML = `
-  <div class="top"><button class="l" id="quit">Save and leave</button><b>${esc(r.title)}</b>${r.limit ? `<span class="timer" id="tm" role="timer" aria-label="Time left"></span>` : `<span class="s">${r.i + 1} of ${n}</span>`}</div>
+  <div class="top"><button class="l" id="quit">Save and leave</button><b>${esc(r.title)}</b>${r.limit ? `<span class="timer" id="tm" role="timer" aria-label="Time left"></span>` : `<span class="s">Marked as you go</span>`}</div>
   <fieldset>
     <legend>
-      <span class="qn"><span class="cond">Question ${r.i + 1}${r.limit ? ` <span class="s" style="font-stretch:100%;font-weight:400">of ${n}</span>` : ""}</span><span>${checked ? `${good ? marks(q) : 0} of ${marks(q)}` : `(${marks(q)} marks)`}</span></span>
+      <span class="qn"><span class="cond">Question ${r.i + 1} <span class="s" style="font-stretch:100%;font-weight:400">of ${n}</span></span><span>${checked ? `${good ? marks(q) : 0} of ${marks(q)}` : `(${marks(q)} marks)`}</span></span>
       <span class="s" style="display:block;font-stretch:100%;font-weight:400">${multi ? "More than one answer is correct. Choose ALL of them." : "Choose ONE answer."}</span>
       <span class="stem" style="display:block">${esc(q.q)}</span>
     </legend>
@@ -313,7 +321,7 @@ function question() {
   <div class="nav">
     <button id="prev" ${r.i ? "" : "disabled"}>Previous</button>
     ${r.exam ? (r.i < n - 1 ? `<button class="p" id="next">Next</button>` : `<button class="p" id="fin">Hand in</button>`)
-      : (checked ? `<button class="p" id="next">${r.i < n - 1 ? "Next" : "See marks"}</button>` : `<button class="p" id="chk" ${picked.length ? "" : "disabled"}>Mark it</button>`)}
+      : (checked ? `<button class="p" id="next">${r.i < n - 1 ? "Next" : "See marks"}</button>` : `<button class="p" id="chk" ${picked.length ? "" : "disabled"}>Mark my answer</button>`)}
   </div>
   ${r.exam ? `<details ${n > 40 ? "" : "open"}><summary>Go to a question. ${answered} of ${n} answered.</summary><div class="grid">${r.ids.map((id, i) => `<button data-i="${i}" class="${(r.ans[id] || []).length ? "done" : ""} ${i === r.i ? "cur" : ""}" aria-label="Question ${i + 1}, ${(r.ans[id] || []).length ? "answered" : "not answered"}"${i === r.i ? ' aria-current="true"' : ""}>${i + 1}</button>`).join("")}</div><button id="fin2">Hand in</button></details>` : ""}`;
   app.querySelectorAll("input[name=o]").forEach(e => e.onchange = () => {
@@ -354,14 +362,16 @@ function results() {
   const r = st.run, by = {}, past = r.ids.some(id => BYID[id].week === 0);
   r.ids.forEach(id => { const q = BYID[id], k = q.week === 0 ? q.topic : (WEEKS[q.week] || q.week), ok = same(r.ans[id] || [], q.answer); by[k] = by[k] || [0, 0]; by[k][1]++; if (ok) by[k][0]++; });
   const right = r.ids.filter(id => same(r.ans[id] || [], BYID[id].answer)).length;
+  const wrongN = r.ids.filter(id => (r.ans[id] || []).length && !same(r.ans[id], BYID[id].answer)).length;
   const areas = Object.entries(by).sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1]);
   app.innerHTML = `<div class="top"><button class="l" id="back">Back to papers</button><b>${esc(r.title)}</b><span></span></div>
   <h1 style="margin-top:20px">Your mark</h1>
   <div class="score"><span class="n" aria-hidden="true">${r.score}<svg viewBox="0 0 120 90" preserveAspectRatio="none"><path class="red" style="stroke-width:2.2" vector-effect="non-scaling-stroke" d="M62 6C96 3 116 22 114 46C112 72 84 86 54 84C24 82 4 66 6 42C8 20 34 6 70 8"/></svg></span>
-  <p><b>${r.score} out of ${r.total}.</b> ${right} of ${r.ids.length} questions right in ${fmt(r.took)}${r.limit && r.took >= r.limit ? ". Time ran out" : ""}.</p></div>
+  <p><b>${r.score} out of ${r.total}.</b> ${right} of ${r.ids.length} questions right in ${fmt(r.took)}${r.limit && r.took >= r.limit ? ". Time ran out" : ""}.${wrongN ? ` ${wrongN} wrong ${wrongN === 1 ? "answer is" : "answers are"} now in Corrections on the papers list.` : ""} Leaving this page clears the marked paper.</p></div>
   <h2>By ${past ? "topic" : "week"}</h2>
   <table><tr><th scope="col">${past ? "Topic" : "Week"}</th><th scope="col" class="num">Right</th></tr>${areas.map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${v[0]} of ${v[1]}</td></tr>`).join("")}</table>
-  <h2>Marked paper</h2><button id="only">Show wrong answers only</button><div id="rev"></div>${FOOT}`;
+  <h2>Marked paper</h2><button id="only">Show wrong answers only</button><div id="rev"></div>
+  <div class="nav"><button id="up">Back to the top</button><button class="p" id="back2">Back to papers</button></div>${FOOT}`;
   const draw = wrongOnly => {
     document.getElementById("rev").innerHTML = r.ids.map((id, i) => {
       const q = BYID[id], pk = r.ans[id] || [], ok = same(pk, q.answer);
@@ -372,17 +382,21 @@ function results() {
   };
   let wo = false; draw(wo); focusOn("h1");
   on("only", e => { wo = !wo; e.target.textContent = wo ? "Show every question" : "Show wrong answers only"; draw(wo); });
-  on("back", () => { st.run = null; save(); home(); });
+  const leave = () => { st.run = null; save(); home(); window.scrollTo(0, 0); };
+  on("back", leave); on("back2", leave); on("up", () => { window.scrollTo(0, 0); focusOn("h1"); });
 }
 
 function notes(week) {
-  const n = DATA.notes.find(x => x.week === week) || DATA.notes[0];
+  const n = DATA.notes.find(x => x.week === week) || DATA.notes[0], nx = DATA.notes[DATA.notes.indexOf(n) + 1];
+  const tab = x => x.week === 0 ? "Cheat sheet" : (x.week === 7 ? "Weeks 7 and 8" : "Week " + x.week);
   app.innerHTML = `<div class="top"><button class="l" id="back">Back to papers</button><b>Revision notes</b><span></span></div>
-  <div class="tabs">${DATA.notes.map(x => `<label><input type="radio" name="w" value="${x.week}" ${x === n ? "checked" : ""}>${x.week === 0 ? "Cheat sheet" : (x.week === 7 ? "Weeks 7 and 8" : "Week " + x.week)}</label>`).join("")}</div>
-  <div class="notes">${n ? n.html : "<p>No notes yet.</p>"}</div>`;
+  <div class="tabs">${DATA.notes.map(x => `<label><input type="radio" name="w" value="${x.week}" ${x === n ? "checked" : ""}>${tab(x)}</label>`).join("")}</div>
+  <div class="notes">${n ? n.html : "<p>No notes yet.</p>"}</div>
+  <div class="nav"><button id="back2">Back to papers</button>${nx ? `<button class="p" id="nx">Next sheet, ${tab(nx)}</button>` : ""}</div>`;
   window.scrollTo(0, 0);
   app.querySelectorAll("input[name=w]").forEach(e => e.onchange = () => { notes(+e.value); app.querySelector("input[name=w]:checked").focus(); });
-  on("back", () => home());
+  on("back", () => home()); on("back2", () => { home(); window.scrollTo(0, 0); });
+  on("nx", () => { notes(nx.week); app.querySelector("input[name=w]:checked").focus(); });
 }
 
 if (st.run && !st.run.ids.every(id => BYID[id])) st.run = null;
