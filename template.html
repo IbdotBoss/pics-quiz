@@ -184,7 +184,7 @@ function home() {
     ${HASPAST ? paper("2024-25 past paper", "The real questions in their original order.", "40 questions, 50 min", [["s-past", "Study", 1], ["m-past", "Test"]]) : ""}
     ${paper("Core set", "One question for each list, body, Act and number on the cheat sheet in Revision notes.", CORE.length + " questions", [["s-core", "Study", 1], ["m-core", "Test"]])}
     ${paper("Practice by week", "Choose weeks, then study or test.", bank.length + " questions", [["m-prac", "Choose weeks"]])}
-    ${paper("Corrections", wrongN ? "Questions you got wrong, until you get each one right." : "Nothing here until you get a question wrong.", wrongN + " to redo", [["s-wrong", "Study", 0, !wrongN], ["m-wrong", "Redo", 0, !wrongN]])}
+    ${paper("Questions to redo", wrongN ? "Questions you got wrong, until you get each one right." : "Nothing here until you get a question wrong.", wrongN + " to redo", [["s-wrong", "Study", 0, !wrongN], ["m-wrong", "Redo", 0, !wrongN]])}
     ${paper("Mock test", "A fresh draw each time, weighted like the 2024-25 paper. Marked when you hand in.", "40 questions, 50 min", [["m-mock", "Test"]])}
   </div>
   ${last.length ? `<h2>Recent marks</h2><table><tr><th scope="col">Paper</th><th scope="col">Date</th><th scope="col" class="num">Mark</th></tr>${last.map(h => `<tr><td>${esc(h.title)}</td><td>${new Date(h.at).toLocaleDateString()}</td><td class="num">${h.score} of ${h.total} marks</td></tr>`).join("")}</table>` : ""}
@@ -200,11 +200,11 @@ function home() {
   const pastIds = Q.filter(q => q.week === 0).map(q => q.id), wrongIds = () => Object.keys(st.wrong).filter(id => BYID[id]).sort();
   const pastTest = () => start({title:"2024-25 past paper", ids:pastIds, exam:true, keepOrder:true, limit:50 * 60});
   const coreTest = () => start({title:"Core set", ids:leastSeen(CORE).map(q => q.id), exam:false});
-  const wrongTest = () => start({title:"Corrections", ids:shuffle(wrongIds()), exam:false});
+  const wrongTest = () => start({title:"Questions to redo", ids:shuffle(wrongIds()), exam:false});
   on("s-past", () => study("2024-25 past paper", pastIds, pastTest));
   on("s-core", () => study("Core set", CORE.map(q => q.id), coreTest));
   on("m-core", coreTest);
-  on("s-wrong", () => study("Corrections", wrongIds(), wrongTest));
+  on("s-wrong", () => study("Questions to redo", wrongIds(), wrongTest));
   on("m-past", pastTest); on("m-wrong", wrongTest);
   on("m-notes", () => notes(DATA.notes[0] && DATA.notes[0].week));
 }
@@ -295,7 +295,7 @@ function setup() {
 
 function start(o) {
   if (st.run && !st.run.done && !confirm(`This replaces your unfinished ${st.run.title.toLowerCase()}. Start the new one?`)) return;
-  if (st.run && st.run.done && st.run.exam && !confirm(`This clears your marked ${st.run.title.toLowerCase()}. Your wrong answers stay in Corrections. Start the new one?`)) return;
+  if (st.run && st.run.done && st.run.exam && !confirm(`This clears your marked ${st.run.title.toLowerCase()}. Your wrong answers stay in Questions to redo. Start the new one?`)) return;
   const order = {};
   o.ids.forEach(id => { const n = BYID[id].options.length, idx = [...Array(n).keys()]; order[id] = o.keepOrder ? idx : shuffle(idx); });
   st.run = {title:o.title, ids:o.ids, exam:!!o.exam, limit:o.limit || 0, t0:Date.now(), i:0, ans:{}, checked:{}, order, done:false};
@@ -372,7 +372,7 @@ function results() {
   app.innerHTML = `<div class="top"><button class="l" id="back">Back to papers</button><b>${esc(r.title)}</b><span></span></div>
   <h1 style="margin-top:20px">Your mark</h1>
   <div class="score"><span class="n" aria-hidden="true">${r.score}<svg viewBox="0 0 120 90" preserveAspectRatio="none"><path class="red" style="stroke-width:2.2" vector-effect="non-scaling-stroke" d="M62 6C96 3 116 22 114 46C112 72 84 86 54 84C24 82 4 66 6 42C8 20 34 6 70 8"/></svg></span>
-  <p><b>${r.score} out of ${r.total} marks.</b> ${right} of ${r.ids.length} questions right in ${fmt(r.took)}${r.limit && r.took >= r.limit ? ". Time ran out" : ""}.${wrongN ? ` ${wrongN} wrong ${wrongN === 1 ? "answer is" : "answers are"} now in Corrections on the papers list.` : ""} Leaving this page clears the marked paper.</p></div>
+  <p><b>${r.score} out of ${r.total} marks.</b> ${right} of ${r.ids.length} questions right in ${fmt(r.took)}${r.limit && r.took >= r.limit ? ". Time ran out" : ""}.${wrongN ? ` ${wrongN} wrong ${wrongN === 1 ? "answer is" : "answers are"} now in Questions to redo on the papers list.` : ""} Leaving this page clears the marked paper.</p></div>
   <h2>By ${past ? "topic" : "week"}</h2>
   <table><tr><th scope="col">${past ? "Topic" : "Week"}</th><th scope="col" class="num">Right</th></tr>${areas.map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${v[0]} of ${v[1]}</td></tr>`).join("")}</table>
   <h2>Marked paper</h2><button id="only">Show wrong answers only</button><div id="rev"></div>
@@ -387,7 +387,7 @@ function results() {
   };
   let wo = false; draw(wo); focusOn("h1");
   on("only", e => { wo = !wo; e.target.textContent = wo ? "Show every question" : "Show wrong answers only"; draw(wo); });
-  const leave = () => { if (r.exam && !confirm("Leave and clear this marked paper? Your wrong answers stay in Corrections.")) return; st.run = null; save(); home(); window.scrollTo(0, 0); };
+  const leave = () => { if (r.exam && !confirm("Leave and clear this marked paper? Your wrong answers stay in Questions to redo.")) return; st.run = null; save(); home(); window.scrollTo(0, 0); };
   on("back", leave); on("back2", leave); on("up", () => { window.scrollTo(0, 0); focusOn("h1"); });
 }
 
