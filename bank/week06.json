@@ -974,5 +974,84 @@
   "explain": "Slide 3 gives sociology, philosophy and science definitions.",
   "source": "Lecture 6 (Ethics) slide 3",
   "flag": ""
+ },
+ {
+  "id": "w06-047",
+  "week": 6,
+  "topic": "Intellectual Property",
+  "type": "single",
+  "q": "In the UK, which form of intellectual property protects the code of a computer program automatically, without registering it?",
+  "options": [
+   "Copyright",
+   "Patent",
+   "Trademark",
+   "Registered design"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Copyright arises automatically when an original work such as software is created. Patents and trademarks must be applied for and registered.",
+  "source": "Lecture 6 (Ethics) slide 22, plus general UK law",
+  "flag": "The slides only name intellectual property law and copyright. The lecturer said copyright, patent and trademark will get a basic question, so this follows general UK law."
+ },
+ {
+  "id": "w06-048",
+  "week": 6,
+  "topic": "Intellectual Property",
+  "type": "single",
+  "q": "Which form of intellectual property protects a brand name or logo that identifies a company's goods or services?",
+  "options": [
+   "Copyright",
+   "Patent",
+   "Trademark",
+   "Confidentiality agreement"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "A trademark protects signs such as names and logos that tell one trader's goods or services apart from another's.",
+  "source": "Lecture 6 (Ethics) slide 22, plus general UK law",
+  "flag": "The slides only name intellectual property law and copyright. The lecturer said copyright, patent and trademark will get a basic question, so this follows general UK law."
+ },
+ {
+  "id": "w06-049",
+  "week": 6,
+  "topic": "Intellectual Property",
+  "type": "single",
+  "q": "Which form of intellectual property protects a new invention, and has to be applied for and granted?",
+  "options": [
+   "Copyright",
+   "Patent",
+   "Trademark",
+   "Licence"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A patent protects a new invention. In the UK it is granted by the Intellectual Property Office after an application.",
+  "source": "Lecture 6 (Ethics) slide 22, plus general UK law",
+  "flag": "The slides only name intellectual property law and copyright. The lecturer said copyright, patent and trademark will get a basic question, so this follows general UK law."
+ },
+ {
+  "id": "w06-050",
+  "week": 6,
+  "topic": "Intellectual Property",
+  "type": "multi",
+  "q": "Which statements about UK intellectual property are correct?",
+  "options": [
+   "Copyright arises automatically when an original work is created",
+   "A patent must be applied for and granted",
+   "A trademark can protect a company logo",
+   "A trademark protects how an invention works",
+   "Copyright must be registered before it applies"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explain": "Copyright is automatic, patents are granted after an application, and trademarks protect names and logos. How an invention works is a patent matter.",
+  "source": "Lecture 6 (Ethics) slide 22, plus general UK law",
+  "flag": "The slides only name intellectual property law and copyright. The lecturer said copyright, patent and trademark will get a basic question, so this follows general UK law."
  }
 ]

@@ -2,7 +2,7 @@
 
 Live at https://ibdotboss.github.io/pics-quiz/
 
-A study app for the MOD002647 Professional Issues, Computing and Society in-class test. The test has 40 questions in 50 minutes. Questions 1 to 20 have one answer and carry 2 marks each. Questions 21 to 40 have several correct answers and carry 3 marks each.
+A study app for the MOD002647 Professional Issues, Computing and Society in-class test. The 2026-27 test has 25 questions in 50 minutes, 4 marks each. Questions 1 to 15 have one answer. Questions 16 to 25 have several correct answers and score 4 if every answer is right, 2 if only right answers are ticked but some are missed, and 0 if any wrong answer is ticked. The app marks every paper this way. The 2024-25 paper had 40 questions at 2 and 3 marks, all or nothing.
 
 GitHub Pages serves `docs/index.html`. It is one self-contained file that works offline, and `index.html` is the same file for opening locally. Marks are kept in the browser's localStorage.
 
@@ -17,7 +17,7 @@ The papers are listed in the order to work through them. Each question paper has
 | Core set | 84 questions, one for each list, body, Act and number on the cheat sheet. The ids are in `bank/core.txt`. |
 | Practice by week | You pick the weeks and sources, then study or test. Each test answer is marked at once, with the explanation and the slide it came from. |
 | Questions to redo | Every question you have got wrong, until you get it right. |
-| Mock test | 40 questions in test format, 50 minutes, marked at the end. Weeks are weighted like the 2024-25 paper, so Data Protection, the Computer Misuse Act and Freedom of Information carry most of it. As on that paper, 8 of the 20 choose-all questions have every option correct. Questions you have seen least come first. |
+| Mock test | 25 questions in this year's format, 15 one-answer then 10 choose-all, 50 minutes, marked at the end. Data Protection, the Computer Misuse Act, Freedom of Information and System Failures carry most of it, as the lecturer said. 4 of the 10 choose-all questions have every option correct, the same share as the 2024-25 paper. Questions you have seen least come first. |
 
 ## How answers are decided
 

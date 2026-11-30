@@ -1294,7 +1294,7 @@
   ],
   "explain": "The NCCU responds to threats and reduces cyber crime. GCHQ protects the UK and defends Government systems. The NCSC protects UK critical services. NIST is a US agency, and OWASP supports application security.",
   "source": "Lecture 4 (CMA) slide 22-25",
-  "flag": ""
+  "flag": "The tutor's revision session counted OWASP, CREST, the ICO and the NCA as correct for a broader question asking which government or professional bodies help reduce cyber crime. See w07-083. Read the wording carefully."
  },
  {
   "id": "w07-065",
@@ -1684,6 +1684,56 @@
   ],
   "explain": "Cybercrime is cyber-dependent crime plus cyber-enabled crime, according to the UK Government in 2016.",
   "source": "Lecture 4 (CMA) slide 7",
+  "flag": ""
+ },
+ {
+  "id": "w07-083",
+  "week": 7,
+  "topic": "Cyber Security Bodies",
+  "type": "multi",
+  "q": "Which government bodies or professional bodies help prevent cyber crime and reduce cyber threats?",
+  "options": [
+   "National Cyber Crime Unit (NCCU)",
+   "National Crime Agency (NCA)",
+   "ICO",
+   "GCHQ",
+   "National Cyber Security Centre (NCSC)",
+   "OWASP",
+   "CREST"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "explain": "The tutor's answer was all of them. The NCCU, NCA, GCHQ and NCSC tackle cyber crime directly. The ICO can fine under the Data Protection Act, OWASP supports application security and CREST represents the information security industry, so each helps reduce cyber threats. Read the wording. A question about which body's main job is protecting critical services has one answer, the NCSC.",
+  "source": "Seminar, tutor's revision session before the test",
+  "flag": "Not on the lecture slides. The tutor treated every option as correct because the question says government OR professional bodies and asks who helps. Question w07-064, keyed from slides 22 to 25, leaves OWASP out of a narrower question, so the wording decides it."
+ },
+ {
+  "id": "w07-084",
+  "week": 7,
+  "topic": "Computer Misuse",
+  "type": "multi",
+  "q": "Which of the following are cyber-enabled crimes?",
+  "options": [
+   "Online marketplaces for illegal items such as drugs and guns",
+   "Offensive communications such as cyberbullying on social media",
+   "Illicit intrusion into computer networks",
+   "Hacking and defacing a website",
+   "Economic crime such as fraud, IP theft and forgery"
+  ],
+  "answer": [
+   0,
+   1,
+   4
+  ],
+  "explain": "Cyber-enabled crimes are traditional crimes made bigger by technology. Intrusion into networks and defacing a website can only happen with a computer, so they are cyber-dependent.",
+  "source": "Lecture 4 (CMA) slide 8-9, asked in the tutor's revision seminar",
   "flag": ""
  }
 ]

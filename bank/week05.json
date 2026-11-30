@@ -1161,5 +1161,47 @@
   "explain": "Slides 13 to 14 say a poorly designed interface introduces user errors, it is difficult to guard against faulty hardware, and there is no excuse for faulty code.",
   "source": "Lecture 5 slide 13-14",
   "flag": ""
+ },
+ {
+  "id": "w05-058",
+  "week": 5,
+  "topic": "System Failures",
+  "type": "single",
+  "q": "Once a fault occurs in a system, is a failure always inevitable, regardless of how the system is designed?",
+  "options": [
+   "Yes, any fault leads to a failure",
+   "No, a fault-tolerant design can keep working after a fault, as a plane with two engines can fly on one",
+   "Yes, unless the fault is in software",
+   "No, because faults only happen in hardware"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "False. Inevitable means it happens no matter what, but a system can be designed so one fault does not cause a failure. The tutor's example was a plane that carries on with one engine when the other fails.",
+  "source": "Seminar, tutor's revision session before the test",
+  "flag": "Not on the lecture slides. Taken from the tutor's revision session before the test."
+ },
+ {
+  "id": "w05-059",
+  "week": 5,
+  "topic": "System Failures",
+  "type": "multi",
+  "q": "Which statements about fault tolerance are correct?",
+  "options": [
+   "Redundancy is a fault tolerance technique",
+   "Error detection is a fault tolerance technique",
+   "Fault tolerance techniques aim to stop faults propagating into system failures",
+   "A plane that can fly on one engine after the other fails is an example of fault tolerance",
+   "Once a fault occurs, a failure is inevitable whatever the design"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explain": "Redundancy and error detection aim to stop a fault turning into a system failure, so a fault does not make failure inevitable.",
+  "source": "Seminar, tutor's revision session before the test",
+  "flag": "Not on the lecture slides. Taken from the tutor's revision session before the test."
  }
 ]

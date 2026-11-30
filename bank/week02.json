@@ -1381,5 +1381,25 @@
   "explain": "Tipping the scale in a few states with as few as 100,000 voters is sufficient to impact election results.",
   "source": "Reading (Isaak and Hanna 2018) page 58",
   "flag": ""
+ },
+ {
+  "id": "w02-077",
+  "week": 2,
+  "topic": "Data Protection",
+  "type": "multi",
+  "q": "Which statements about the ICO's powers are correct?",
+  "options": [
+   "The ICO can impose fines for infringing the data protection principles",
+   "The ICO can issue penalty notices for failing to comply with data protection obligations",
+   "Only criminal courts, not the ICO, can impose financial penalties for data protection breaches",
+   "The ICO is supervised by the local council"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "The ICO enforces data protection law and can issue fines and penalty notices itself, so it does not need a court to impose a financial penalty.",
+  "source": "Seminar, tutor's revision session before the test",
+  "flag": "Not on the lecture slides. Taken from the tutor's revision session before the test."
  }
 ]
