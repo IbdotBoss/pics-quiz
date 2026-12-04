@@ -50,15 +50,15 @@ for path in sorted(glob.glob(os.path.join(HERE, "bank", "*.json"))):
         q["kind"] = kind(q["source"])
         questions.append(q)
 
-core = set()
+core = []
 for line in open(os.path.join(HERE, "bank", "core.txt"), encoding="utf8"):
     if not line.startswith("#"):
-        core.update(line.split())
-unknown = core - {q["id"] for q in questions}
+        core.extend(line.split())
+unknown = set(core) - {q["id"] for q in questions}
 if unknown:
     errors.append("core.txt names ids that are not in the bank: " + " ".join(sorted(unknown)))
 for q in questions:
-    q["core"] = q["id"] in core
+    q["core"] = core.index(q["id"]) + 1 if q["id"] in core else 0  # place in the study order
 
 if errors:
     print("\n".join(errors))

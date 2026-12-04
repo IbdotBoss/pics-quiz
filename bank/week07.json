@@ -4,19 +4,19 @@
   "week": 7,
   "topic": "Computer Misuse",
   "type": "single",
-  "q": "How many sections of the Computer Misuse Act 1990 set out offences?",
+  "q": "How many levels of offence are there in the Computer Misuse Act 1990?",
   "options": [
-   "Six",
+   "Two",
    "Three",
-   "Four",
-   "Five"
+   "Five",
+   "Seven"
   ],
   "answer": [
-   3
+   1
   ],
-  "explain": "The slide lists Section 1, Section 2, Section 3, Section 3ZA and Section 3A.",
-  "source": "Lecture 4 (CMA) slide 10",
-  "flag": "A past-test style question asks about \"levels of offences\". The slide gives five sections, but penalties are given for only three, S1, S2 and S3. Check which count the question means."
+  "explain": "Three. Section 1 is unauthorised access, Section 2 is access with intent to commit further offences, and Section 3 is acts intended to impair a computer.",
+  "source": "Lecture 4 (CMA) slide 12",
+  "flag": "Slide 10 lists five sections, because 3ZA and 3A were added later. The lecturer said three levels in the revision lecture."
  },
  {
   "id": "w07-002",
@@ -1294,7 +1294,7 @@
   ],
   "explain": "The NCCU responds to threats and reduces cyber crime. GCHQ protects the UK and defends Government systems. The NCSC protects UK critical services. NIST is a US agency, and OWASP supports application security.",
   "source": "Lecture 4 (CMA) slide 22-25",
-  "flag": "The tutor's revision session counted OWASP, CREST, the ICO and the NCA as correct for a broader question asking which government or professional bodies help reduce cyber crime. See w07-083. Read the wording carefully."
+  "flag": "The tutor also counted OWASP for a question like this. The slides do not. See w07-083 for the safe answers."
  },
  {
   "id": "w07-065",
@@ -1691,28 +1691,24 @@
   "week": 7,
   "topic": "Cyber Security Bodies",
   "type": "multi",
-  "q": "Which government bodies or professional bodies help prevent cyber crime and reduce cyber threats?",
+  "q": "Which of these bodies work to prevent cyber threats and reduce cyber crime in the UK?",
   "options": [
    "National Cyber Crime Unit (NCCU)",
    "National Crime Agency (NCA)",
-   "ICO",
    "GCHQ",
    "National Cyber Security Centre (NCSC)",
-   "OWASP",
-   "CREST"
+   "Local councils",
+   "The Information Rights Tribunal"
   ],
   "answer": [
    0,
    1,
    2,
-   3,
-   4,
-   5,
-   6
+   3
   ],
-  "explain": "The tutor's answer was all of them. The NCCU, NCA, GCHQ and NCSC tackle cyber crime directly. The ICO can fine under the Data Protection Act, OWASP supports application security and CREST represents the information security industry, so each helps reduce cyber threats. Read the wording. A question about which body's main job is protecting critical services has one answer, the NCSC.",
-  "source": "Seminar, tutor's revision session before the test",
-  "flag": "Not on the lecture slides. The tutor treated every option as correct because the question says government OR professional bodies and asks who helps. Question w07-064, keyed from slides 22 to 25, leaves OWASP out of a narrower question, so the wording decides it."
+  "explain": "These four are safe to tick. If the test also offers the ICO, OWASP or CREST, leave them blank unless you are sure, because missing a right answer still scores 2 and one wrong tick scores 0.",
+  "source": "Lecture 4 (CMA) slide 22-23 and the tutor's revision seminar",
+  "flag": "The tutor also counted the ICO, OWASP and CREST. The slides do not give them this job, so they are disputed and left out here."
  },
  {
   "id": "w07-084",

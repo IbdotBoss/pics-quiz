@@ -131,7 +131,7 @@ const same = (a, b) => a.length === b.length && a.every(x => b.includes(x));
 const got = (q, pk) => same(pk, q.answer) ? 4 : q.type === "multi" && pk.length && pk.every(k => q.answer.includes(k)) ? 2 : 0;
 const bank = Q.filter(q => q.week !== 0);
 const weeksPresent = [...new Set(bank.map(q => q.week))].sort((a, b) => a - b);
-const HASPAST = Q.some(q => q.week === 0), CORE = bank.filter(q => q.core);
+const HASPAST = Q.some(q => q.week === 0), CORE = bank.filter(q => q.core).sort((a, b) => a.core - b.core);
 let tick = null, first = true;
 // After each re-render, put keyboard and screen-reader focus on the new view.
 const focusOn = sel => { const e = app.querySelector(sel); if (e) { e.tabIndex = -1; e.focus({preventScroll:true}); } };
@@ -184,7 +184,7 @@ function home() {
     ${resume ? paper("Resume " + st.run.title.toLowerCase(), resumeNote(), Object.values(st.run.ans).filter(a => a.length).length + " of " + st.run.ids.length + " questions answered", [["resume", "Resume", 1]]) : ""}
     ${paper("Revision notes", "Acts and years, acronyms, numbers and the lists to know.", DATA.notes.length + " sheets", [["m-notes", "Open", 1]])}
     ${HASPAST ? paper("2024-25 past paper", "The real questions in their original order.", "40 questions, 50 min", [["s-past", "Study", 1], ["m-past", "Test"]]) : ""}
-    ${paper("Core set", "One question for each list, body, Act and number on the cheat sheet in Revision notes.", CORE.length + " questions", [["s-core", "Study", 1], ["m-core", "Test"]])}
+    ${paper("Core set", "The questions closest to what the lecturer and tutor said to revise, main topics first.", CORE.length + " questions", [["s-core", "Study", 1], ["m-core", "Test"]])}
     ${paper("Practice by week", "Choose weeks, then study or test.", bank.length + " questions", [["m-prac", "Choose weeks"]])}
     ${paper("Questions to redo", wrongN ? "Questions you got wrong, until you get each one right." : "Nothing here until you get a question wrong.", wrongN + " to redo", [["s-wrong", "Study", 0, !wrongN], ["m-wrong", "Redo", 0, !wrongN]])}
     ${paper("Mock test", "A fresh draw each time in this year's format, 15 one-answer and 10 choose-all questions. Marked when you hand in.", "25 questions, 50 min", [["m-mock", "Test"]])}

@@ -79,7 +79,7 @@ The Data Protection lecture's list of laws gives RIPA as 2018 and the DPA as "19
 | 40 days, up to £10 | Subject access under Principle 6 *slide* |
 | 16 | Under this age, online services on consent need a parent or guardian's authorisation |
 | 20 working days | FOI deadline (the paper's wrong option said 30) |
-| 5 | Sections of the CMA listed: 1, 2, 3, 3ZA, 3A |
+| 3 | Levels of offence in the CMA: sections 1, 2 and 3. The slide also lists 3ZA and 3A |
 | 2 / 5 / 10 years | CMA prison terms for S1 / S2 / S3. S1 was 6 months before |
 | 6 | PCI DSS goals |
 | 6 | Causes of system failure |
@@ -311,14 +311,12 @@ Then decide.
 3. Duty to Relevant Authority
 4. Duty to the Profession
 
-## Questions worth asking the tutor
+## Unsettled points
 
-The 2024-25 paper and the slides leave these seven points unsettled.
+The 2024-25 paper and the slides leave these points unsettled.
 
-1. **Levels of offence in the CMA.** The slides list five sections and give penalties for three. Is the expected answer 3 or 5?
-2. **Who holds the right to access information under FOI.** The paper's wording could mean the public authorities or the members of the public.
-3. **Hacking as an offence under other laws.** Does RIPA 2000 count? The hacking slide does not name it.
-4. **What the ICO enforces.** Is it the DPA 2018 only, or GDPR 2016 as well?
-5. **Bodies that prevent cyber threat and reduce cybercrime.** Does the NCA count alongside the NCCU and GCHQ?
-6. **Project scale as a reason for system failure.** The slide says "large projects have a momentum of their own". Does "project scale is too large" count as the same point?
-7. **How choose-all questions are marked.** Is it all or nothing, are there part marks, and does a wrong tick lose marks?
+1. **Who holds the right to access information under FOI.** The paper's wording could mean the public authorities or the members of the public.
+2. **Hacking as an offence under other laws.** Does RIPA 2000 count? The hacking slide does not name it.
+3. **What the ICO enforces.** Is it the DPA 2018 only, or GDPR 2016 as well?
+4. **Bodies that prevent cyber threat and reduce cybercrime.** The NCCU, NCA, GCHQ and NCSC are safe to tick. The tutor also counted the ICO, OWASP and CREST, but the slides do not give them this job.
+5. **Project scale as a reason for system failure.** The slide says "large projects have a momentum of their own". Does "project scale is too large" count as the same point?

@@ -1487,5 +1487,26 @@
   "explain": "Hugging Face defended itself using an open AI model, a small real instance of AI-versus-AI defence.",
   "source": "New Species in a Built Ecosystem slide 17",
   "flag": ""
+ },
+ {
+  "id": "w03-079",
+  "week": 3,
+  "topic": "Freedom of Information",
+  "type": "multi",
+  "q": "Which of these are matters of public interest under FOI 2000?",
+  "options": [
+   "How public money is spent",
+   "Plans for a new railway line",
+   "A change in tax",
+   "A pop star's concert that 80,000 people will attend"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explain": "Public interest does not mean what interests the public. The lecturer said a concert does not count however many people go, while a new railway line or a tax change affects people's lives.",
+  "source": "Lecture 3 slide 13, with examples from the revision lecture",
+  "flag": ""
  }
 ]

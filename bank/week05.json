@@ -1203,5 +1203,105 @@
   "explain": "Redundancy and error detection aim to stop a fault turning into a system failure, so a fault does not make failure inevitable.",
   "source": "Seminar, tutor's revision session before the test",
   "flag": "Not on the lecture slides. Taken from the tutor's revision session before the test."
+ },
+ {
+  "id": "w05-060",
+  "week": 5,
+  "topic": "System Failures",
+  "type": "single",
+  "q": "Staff keep entering wrong figures because the screen layout is confusing. Which cause of system failure is this?",
+  "options": [
+   "Poor user interface",
+   "Faulty hardware",
+   "Inadequate user training",
+   "Poor fit between system and organisation",
+   "Incorrect assumptions"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "If the interface is poorly designed, user errors get introduced.",
+  "source": "Lecture 5 slide 13",
+  "flag": ""
+ },
+ {
+  "id": "w05-061",
+  "week": 5,
+  "topic": "System Failures",
+  "type": "single",
+  "q": "A company launches a new system without showing staff how to use it, and they make serious errors. Which cause of system failure is this?",
+  "options": [
+   "Poor user interface",
+   "Faulty hardware",
+   "Inadequate user training",
+   "Poor fit between system and organisation",
+   "Incorrect assumptions"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Improper training makes serious errors more likely. The slide calls failures due to a lack of training mistakes by management.",
+  "source": "Lecture 5 slide 15",
+  "flag": ""
+ },
+ {
+  "id": "w05-062",
+  "week": 5,
+  "topic": "System Failures",
+  "type": "single",
+  "q": "A server's disk breaks and the system stops. Which cause of system failure is this?",
+  "options": [
+   "Poor user interface",
+   "Faulty hardware",
+   "Inadequate user training",
+   "Poor fit between system and organisation",
+   "Incorrect assumptions"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A broken disk is faulty hardware.",
+  "source": "Lecture 5 slide 14",
+  "flag": ""
+ },
+ {
+  "id": "w05-063",
+  "week": 5,
+  "topic": "System Failures",
+  "type": "single",
+  "q": "To save money, a company buys a system that does not match how its departments work. Which cause of system failure is this?",
+  "options": [
+   "Poor user interface",
+   "Faulty hardware",
+   "Inadequate user training",
+   "Poor fit between system and organisation",
+   "Incorrect assumptions"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "A poor fit between system and organisation is often driven by cost and poor specification.",
+  "source": "Lecture 5 slide 16",
+  "flag": ""
+ },
+ {
+  "id": "w05-064",
+  "week": 5,
+  "topic": "System Failures",
+  "type": "single",
+  "q": "A development team guesses which units the data uses and does not check. Which cause of system failure is this?",
+  "options": [
+   "Poor user interface",
+   "Faulty hardware",
+   "Inadequate user training",
+   "Poor fit between system and organisation",
+   "Incorrect assumptions"
+  ],
+  "answer": [
+   4
+  ],
+  "explain": "Incorrect assumptions happen when the development team guess, or don't check.",
+  "source": "Lecture 5 slide 12",
+  "flag": ""
  }
 ]

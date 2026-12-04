@@ -1401,5 +1401,107 @@
   "explain": "The ICO enforces data protection law and can issue fines and penalty notices itself, so it does not need a court to impose a financial penalty.",
   "source": "Seminar, tutor's revision session before the test",
   "flag": "Not on the lecture slides. Taken from the tutor's revision session before the test."
+ },
+ {
+  "id": "w02-078",
+  "week": 2,
+  "topic": "Data Protection",
+  "type": "single",
+  "q": "Can a data controller obtain personal data for more than one purpose?",
+  "options": [
+   "No, each set of data can have only one purpose",
+   "Yes, if every purpose is lawful and clearly specified",
+   "Yes, and more purposes can be added later without saying so",
+   "Only if the data subject is paid"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Principle 2 allows one or more specified and lawful purposes. The data cannot then be used in a way incompatible with them.",
+  "source": "Lecture 2 slide 14",
+  "flag": ""
+ },
+ {
+  "id": "w02-079",
+  "week": 2,
+  "topic": "Data Protection",
+  "type": "single",
+  "q": "A survey for a timetable app asks students for their age, which the app does not need. Which principle does this break?",
+  "options": [
+   "Principle 2, specified purposes",
+   "Principle 3, adequate, relevant and not excessive",
+   "Principle 5, not kept longer than necessary",
+   "Principle 8, transfer abroad"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Principle 3 says personal data must be adequate, relevant and not excessive. The lecturer used this example.",
+  "source": "Lecture 2 slide 15",
+  "flag": ""
+ },
+ {
+  "id": "w02-080",
+  "week": 2,
+  "topic": "Data Protection",
+  "type": "single",
+  "q": "A university still holds students' personal data years after it stopped needing it. Which principle does this break?",
+  "options": [
+   "Principle 2, specified purposes",
+   "Principle 3, adequate, relevant and not excessive",
+   "Principle 5, not kept longer than necessary",
+   "Principle 8, transfer abroad"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Principle 5 says personal data must not be kept any longer than is necessary. The lecturer's example was shredding old assignments, because a student ID number identifies a person.",
+  "source": "Lecture 2 slide 17",
+  "flag": ""
+ },
+ {
+  "id": "w02-081",
+  "week": 2,
+  "topic": "Data Protection",
+  "type": "single",
+  "q": "An online service wants to rely on consent to use the data of a child aged 12. Whose permission does it need?",
+  "options": [
+   "The school headmaster",
+   "The child",
+   "A parent or guardian",
+   "The ICO"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "A parent or guardian must give permission. The lecturer gave this question as an example, and the 2024-25 paper asked it too.",
+  "source": "Seminar, lecturer's revision session and the 2024-25 paper",
+  "flag": "The 2024-25 paper says under 16. The lecturer said under 13. The answer is the same for a child aged 12."
+ },
+ {
+  "id": "w02-082",
+  "week": 2,
+  "topic": "Data Protection",
+  "type": "multi",
+  "q": "Which of these data protection principles are numbered correctly?",
+  "options": [
+   "Principle 1, processed fairly and lawfully",
+   "Principle 4, accurate and up to date",
+   "Principle 6, rights of the data subject",
+   "Principle 7, security",
+   "Principle 8, transfer abroad",
+   "Principle 3, not kept longer than necessary",
+   "Principle 5, specified purposes"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "explain": "Not kept longer than necessary is Principle 5, and specified purposes is Principle 2. Principle 3 is adequate, relevant and not excessive.",
+  "source": "Lecture 2 slide 12-20",
+  "flag": ""
  }
 ]
