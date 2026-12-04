@@ -116,7 +116,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;padding-right:0
 <noscript><p style="padding:20px">This practice paper needs JavaScript switched on.</p></noscript>
 <script>
 const DATA = /*DATA*/;
-const WEEKS = {0:"2024-25 paper",1:"Week 1, Introduction and GDPR overview",2:"Week 2, Data Protection",3:"Week 3, Freedom of Information and Privacy",4:"Week 4, Sustainability",5:"Week 5, System Failures",6:"Week 6, Ethics",7:"Weeks 7 and 8, Computer Misuse Act and cyber bodies",9:"Week 9, Professionalism"};
+const WEEKS = {0:"2024-25 paper",1:"Week 1, Introduction and GDPR overview",2:"Week 2, Data Protection",3:"Week 3, Freedom of Information and Privacy",4:"Week 4, Sustainability",5:"Week 5, System Failures",6:"Week 6, Ethics",7:"Weeks 7 and 8, Computer Misuse Act and cyber bodies",8:"Week 7, Intellectual Property",9:"Week 9, Professionalism"};
 const Q = DATA.questions, BYID = Object.fromEntries(Q.map(q => [q.id, q]));
 const LS = "pics-quiz-v1";
 let st = {wrong:{}, seen:{}, run:null, hist:[], prefs:{weeks:null, kinds:["lecture","seminar","reading"], n:20}};
@@ -266,8 +266,8 @@ function startMock() {
     }
     return shuffle(out).map(q => q.id);
   };
-  const single = pick("single", 15, {2:3, 7:3, 3:2, 5:2, 6:1, 1:1, 4:1, 9:1}, 0);
-  const multi = pick("multi", 10, {2:2, 7:2, 3:2, 5:2, 6:1}, 4);
+  const single = pick("single", 15, {2:3, 7:3, 3:2, 5:2, 6:1, 1:1, 4:1, 8:1, 9:1}, 0);
+  const multi = pick("multi", 10, {2:2, 7:2, 3:2, 5:2, 6:1, 8:1}, 4);
   start({title:"Mock test", ids:[...single, ...multi], exam:true, limit:50 * 60});
 }
 
@@ -397,7 +397,7 @@ function results() {
 
 function notes(week) {
   const n = DATA.notes.find(x => x.week === week) || DATA.notes[0], nx = DATA.notes[DATA.notes.indexOf(n) + 1];
-  const tab = x => x.week === 0 ? "Cheat sheet" : (x.week === 7 ? "Weeks 7 and 8" : "Week " + x.week);
+  const tab = x => x.week === 0 ? "Cheat sheet" : (x.week === 7 ? "Weeks 7 and 8" : x.week === 8 ? "Intellectual property" : "Week " + x.week);
   app.innerHTML = `<div class="top"><button class="l" id="back">Back to papers</button><b>Revision notes</b><span></span></div>
   <div class="tabs">${DATA.notes.map(x => `<label><input type="radio" name="w" value="${x.week}" ${x === n ? "checked" : ""}>${tab(x)}</label>`).join("")}</div>
   <div class="notes">${n ? n.html : "<p>No notes yet.</p>"}</div>

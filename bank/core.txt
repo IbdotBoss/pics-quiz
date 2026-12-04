@@ -20,3 +20,5 @@ w01-001 w01-006 w01-008
 w09-001 w09-015 w09-031 w09-034 w09-046
 # Week 4, Sustainability
 w04-005 w04-027
+# Week 7, Intellectual Property
+w08-001 w08-002 w08-003 w08-004 w08-005 w08-006 w08-015

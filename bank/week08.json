@@ -1,0 +1,377 @@
+[
+ {
+  "id": "w08-001",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "single",
+  "q": "Which intellectual property right protects the expression of an idea?",
+  "options": [
+   "Patent",
+   "Copyright",
+   "Trade mark",
+   "Trade secret"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Copyright protects the expression of an idea. Patents protect inventions and trade marks protect brands.",
+  "source": "Lecture (Intellectual Property) slide 3",
+  "flag": ""
+ },
+ {
+  "id": "w08-002",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "single",
+  "q": "Which intellectual property right protects brands and reputations?",
+  "options": [
+   "Copyright",
+   "Patent",
+   "Trade mark",
+   "Design right"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Trade marks protect brands and reputations. The slides call a trade mark a badge of origin.",
+  "source": "Lecture (Intellectual Property) slide 3 and 8",
+  "flag": ""
+ },
+ {
+  "id": "w08-003",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "single",
+  "q": "Which intellectual property right protects an invention for 20 years from filing?",
+  "options": [
+   "Copyright",
+   "Trade mark",
+   "Registered design",
+   "Patent"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "A patent protects an invention for 20 years from filing, provided the renewals are paid.",
+  "source": "Lecture (Intellectual Property) slide 29",
+  "flag": ""
+ },
+ {
+  "id": "w08-004",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "single",
+  "q": "Which of these rights arises automatically on creation, with no registration?",
+  "options": [
+   "Copyright",
+   "Patent",
+   "Registered trade mark",
+   "Registered design"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Copyright arises automatically on creation. The work needs originality.",
+  "source": "Lecture (Intellectual Property) slide 22",
+  "flag": ""
+ },
+ {
+  "id": "w08-005",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "single",
+  "q": "How long does copyright generally last?",
+  "options": [
+   "20 years from filing",
+   "25 years, renewed every 5 years",
+   "70 years from the death of the author",
+   "Forever"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Copyright generally lasts 70 years from the death of the author. 20 years from filing is a patent, and up to 25 years is a registered design.",
+  "source": "Lecture (Intellectual Property) slide 22",
+  "flag": ""
+ },
+ {
+  "id": "w08-006",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "single",
+  "q": "Which of these rights can last forever?",
+  "options": [
+   "Patent",
+   "Copyright",
+   "Registered design",
+   "Trade mark"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "A trade mark can last forever. Patents, copyright and registered designs all end.",
+  "source": "Lecture (Intellectual Property) slide 8, 22, 29 and 38",
+  "flag": ""
+ },
+ {
+  "id": "w08-007",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "single",
+  "q": "An employee writes software in the course of their employment and the contract says nothing about copyright. Who owns the copyright?",
+  "options": [
+   "The employee",
+   "The employer",
+   "The customer who uses it",
+   "Nobody until it is registered"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The author is generally the first owner, but the employer owns work made in the course of employment unless the contract says otherwise.",
+  "source": "Lecture (Intellectual Property) slide 24",
+  "flag": ""
+ },
+ {
+  "id": "w08-008",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "single",
+  "q": "When is it possible to patent software?",
+  "options": [
+   "Only where there is a technical effect",
+   "Always, because it is written work",
+   "Only after it has been sold",
+   "Only when it is open source"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Software patenting is possible only where there is a technical effect. Software is covered by copyright.",
+  "source": "Lecture (Intellectual Property) slide 22 and 25",
+  "flag": ""
+ },
+ {
+  "id": "w08-009",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "single",
+  "q": "A rival copies the look of your product's packaging and customers think its product is yours. You have no registered trade mark. Which remedy fits?",
+  "options": [
+   "Patent infringement",
+   "Passing off",
+   "Breach of confidence",
+   "A Freedom of Information request"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Passing off is a common law remedy. It prevents a person representing their goods or services as those of another, and needs no registration.",
+  "source": "Lecture (Intellectual Property) slide 16-17",
+  "flag": ""
+ },
+ {
+  "id": "w08-010",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "single",
+  "q": "How long does protection for a trade secret last?",
+  "options": [
+   "20 years",
+   "25 years",
+   "70 years",
+   "As long as the information is kept secret"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Confidential information and trade secrets last for as long as the information is kept secret.",
+  "source": "Lecture (Intellectual Property) slide 33",
+  "flag": ""
+ },
+ {
+  "id": "w08-011",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "multi",
+  "q": "Which of these can be a trade mark?",
+  "options": [
+   "A word",
+   "A logo",
+   "A smell",
+   "A colour",
+   "A sound",
+   "A hologram"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "explain": "The slide lists all six. The mark must be distinctive.",
+  "source": "Lecture (Intellectual Property) slide 8",
+  "flag": ""
+ },
+ {
+  "id": "w08-012",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "multi",
+  "q": "Which of these does copyright cover?",
+  "options": [
+   "Software",
+   "Photographs and films",
+   "Books",
+   "Sound recordings",
+   "An invention",
+   "A brand's reputation"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explain": "Copyright covers literary, dramatic, musical and artistic works, including the first four. Inventions are for patents and brands are for trade marks.",
+  "source": "Lecture (Intellectual Property) slide 3 and 22",
+  "flag": ""
+ },
+ {
+  "id": "w08-013",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "multi",
+  "q": "Which of these must be true for something to be patentable?",
+  "options": [
+   "It is new",
+   "It has an inventive step",
+   "It is capable of industrial application",
+   "It is not excluded material",
+   "It has already been sold to the public"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explain": "The four criteria are new, an inventive step, capable of industrial application, and not in a category of excluded material.",
+  "source": "Lecture (Intellectual Property) slide 30",
+  "flag": ""
+ },
+ {
+  "id": "w08-014",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "multi",
+  "q": "Which of these are excluded from the patent system?",
+  "options": [
+   "A scientific theory",
+   "A mathematical method",
+   "A business method",
+   "The presentation of information",
+   "A new machine with an inventive step"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explain": "Discoveries, scientific theories, mathematical methods, the presentation of information and business methods are excluded.",
+  "source": "Lecture (Intellectual Property) slide 30",
+  "flag": "The slide also lists computer programs with question marks, because software can be patented where there is a technical effect (slide 25)."
+ },
+ {
+  "id": "w08-015",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "multi",
+  "q": "Which statements about trade marks are correct?",
+  "options": [
+   "They can be registered or unregistered",
+   "They are a badge of origin",
+   "They must be distinctive",
+   "They protect how an invention works",
+   "They end 20 years after filing"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explain": "Trade marks can be registered or unregistered, act as a badge of origin and must be distinctive. The last two options describe patents.",
+  "source": "Lecture (Intellectual Property) slide 8 and 29",
+  "flag": ""
+ },
+ {
+  "id": "w08-016",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "multi",
+  "q": "Which intellectual property rights can protect a single product such as a smartphone?",
+  "options": [
+   "Copyright",
+   "Patents",
+   "Trade marks",
+   "Design rights"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explain": "The rights overlap, and one product can enjoy all of them. On a phone, copyright covers the software, patents the inventions, trade marks the name and logo, and design rights the shape.",
+  "source": "Lecture (Intellectual Property) slide 3 and 40",
+  "flag": ""
+ },
+ {
+  "id": "w08-017",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "multi",
+  "q": "Which of these are defences to copyright infringement?",
+  "options": [
+   "Having a licence",
+   "Criticism or review",
+   "Reporting current events",
+   "Private study or non-commercial research",
+   "The work was free to copy and paste online"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explain": "Licences, criticism or review, reporting current events, and private study or non-commercial research are on the slide. Finding something online does not make it free to copy.",
+  "source": "Lecture (Intellectual Property) slide 26 and 42",
+  "flag": ""
+ },
+ {
+  "id": "w08-018",
+  "week": 8,
+  "topic": "Intellectual Property",
+  "type": "multi",
+  "q": "What has to be shown for passing off?",
+  "options": [
+   "Goodwill or reputation",
+   "Misrepresentation",
+   "Damage",
+   "A registered trade mark",
+   "An intention to mislead"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explain": "The Jif Lemon case requires goodwill or reputation, misrepresentation and damage. The misrepresentation does not have to be intentional, and no registration is needed.",
+  "source": "Lecture (Intellectual Property) slide 16-17",
+  "flag": ""
+ }
+]

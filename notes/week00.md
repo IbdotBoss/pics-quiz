@@ -6,9 +6,9 @@ This sheet comes from the lecture slides and the 2024-25 paper. The test is mark
 
 Friday 4 December, 9:00 to 9:50, on paper. Bring a blue or black pen and your student ID card, and arrive 15 minutes early. Anyone more than 30 minutes late cannot sit it without a strong reason. The test is worth 20% of the module.
 
-There are 25 questions worth 4 marks each, 100 in total. Questions 1 to 15 have one correct answer. Questions 16 to 25 have more than one, and all of them may be correct. On those, every right answer scores 4, only right answers with some missed scores 2, and ticking any wrong answer scores 0. Tick only what you are sure of.
+There are 25 questions worth 4 marks each, 100 in total. Questions 1 to 15 have one correct answer. Questions 16 to 25 have more than one, and all of them may be correct. On those, ticking all the right answers scores 4, ticking only right answers but missing some scores 2, and ticking any wrong answer scores 0. Tick only what you are sure of.
 
-Most questions come from data protection, the Computer Misuse Act, freedom of information and system failure. Know the eight data protection principles in your own words. Principle 6 is the data subject's rights, and the others are duties of the data controller. Know cyber-dependent from cyber-enabled crime, which UK body does what, and the causes of system failure. Ethics, professionalism and copyright, patent and trademark get lighter questions.
+Most questions come from data protection, the Computer Misuse Act, freedom of information and system failure. Know the eight data protection principles in your own words. Principle 6 is the data subject's rights, and the others are duties of the data controller. Know cyber-dependent from cyber-enabled crime, which UK body does what, and the causes of system failure. Ethics, professionalism and copyright, patent and trade mark get lighter questions. The Intellectual property sheet has a table of the rights.
 
 ## Where the 2024-25 paper's 40 questions came from
 
